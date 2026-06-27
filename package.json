@@ -1,0 +1,12 @@
+{
+  "name": "creatoros-ai",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "dev:all": "start cmd /c \"cd server && npm run dev\" && cd client && npm run dev",
+    "install:all": "cd client && npm install && cd ../server && npm install",
+    "build": "cd client && npm run build"
+  }
+}
